@@ -47,8 +47,7 @@ Every project must include and keep up to date (after every push):
 
 ## 5. Licensing
 
-- **Default License**: **AGPL-v3**.
-- **Terms**: Free for internal use; commercial use requires a separate commercial license from **Thomas Cherickal**.
+- **License**: **MIT** (Thomas's rule for all his projects). Free for any use, including commercial.
 
 ## 6. Automation
 

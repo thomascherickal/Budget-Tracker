@@ -1,4 +1,4 @@
-const CACHE_NAME = 'sovereign-budget-v11';
+const CACHE_NAME = 'sovereign-budget-v12';
 const ASSETS = [
   './',
   './index.html',

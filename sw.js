@@ -1,4 +1,4 @@
-const CACHE_NAME = 'sovereign-budget-v10';
+const CACHE_NAME = 'sovereign-budget-v11';
 const ASSETS = [
   './',
   './index.html',
@@ -15,6 +15,10 @@ const ASSETS = [
   './js/ui.js',
   './js/responsive.js',
   './favicon.jpg',
+  './icons/icon.svg',
+  './icons/icon-192.png',
+  './icons/icon-512.png',
+  './icons/maskable-512.png',
   './manifest.json',
   './lib/lucide.min.js',
   './lib/chart.min.js'
